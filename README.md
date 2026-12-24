@@ -1,2 +1,2 @@
 # godot-cpp demo
-godot-cpp example
+godot-cpp example. Project incomplete.
